@@ -3,11 +3,6 @@
 
 <img src="./banner.png" width="100%" alt="kimye72 - Cybersecurity, Cloud Security, DevSecOps"/>
 
-<br>
-
-⋆ ─────────── ✦ ☾ ✦ ─────────── ⋆
-
-</div>
 
 ## ✦ About Me
 
