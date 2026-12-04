@@ -5,6 +5,8 @@
 
 </div>
 
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
+
 <h2 align="center">✦ About Me</h2>
 
 <div align="center">
@@ -17,9 +19,7 @@ Interested in Cloud Security & DevSecOps
 
 </div>
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ Tech Stack</h2>
 
@@ -58,9 +58,7 @@ Interested in Cloud Security & DevSecOps
 
 </div>
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ Projects</h2>
 
@@ -71,9 +69,7 @@ Interested in Cloud Security & DevSecOps
 | N2SF Security System | Prompt Interception · Data Flow Control | In Progress |
 | AWS DevSecOps Security Pipeline | Cloud Security · Security Automation | In Progress |
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ Achievements</h2>
 
@@ -85,9 +81,7 @@ Interested in Cloud Security & DevSecOps
 
 </div>
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ GitHub Stats</h2>
 
@@ -98,9 +92,7 @@ Interested in Cloud Security & DevSecOps
 
 </div>
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ Contributions</h2>
 
@@ -114,9 +106,7 @@ Interested in Cloud Security & DevSecOps
 
 </div>
 
-<p align="center">
-⋆ ─────────── ✦ ─────────── ⋆
-</p>
+<p align="center"><img src="./divider.svg" width="64%" alt="" /></p>
 
 <h2 align="center">✦ Contact</h2>
 
@@ -126,8 +116,6 @@ Interested in Cloud Security & DevSecOps
   <img src="https://img.shields.io/badge/Email-9469C4?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<br><br>
-
-⋆｡°✩ ☾ ✩°｡⋆
-
 </div>
+
+<p align="center"><img src="./footer.svg" width="100%" alt="Purple pixel night sky" /></p>
